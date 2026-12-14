@@ -2,33 +2,60 @@
   <img src="../img/aiai%20lab.png" alt="AIAI Laboratory" width="100%" />
 </div>
 
-**AIAI Laboratory** (Artificial Intelligence & Advanced Innovation Laboratory) is a technology research and development team formed by young people with a shared interest in artificial intelligence and software.
+# AIAI Laboratory
 
-We research, build, and maintain technology with a simple goal: make AI useful in real-world systems, products, and communities.
+**Artificial Intelligence & Advanced Innovation Laboratory**
+
+AIAI Laboratory is a Vietnam-based research and engineering team working at the intersection of artificial intelligence, software engineering, and applied technology.
+
+We explore new ideas, develop practical systems, and share what we learn through public projects and open-source contributions. Our goal is to turn research into technology that researchers, developers, businesses, and communities can use.
 
 > *Advancing Technology, Advancing the World.*
 
 ## What we do
 
-Our work centers on artificial intelligence and software engineering. Alongside research and experimentation, we build systems that can be deployed and used by communities and businesses.
+- **Artificial Intelligence & Machine Learning:** natural language processing, computer vision, speech processing, graph learning, and generative AI.
+- **AI Agents & Research Tools:** agent workflows, knowledge management, research automation, and tools for reproducible research.
+- **Software Engineering:** web, mobile, and desktop applications, APIs, and system architecture.
+- **Cloud & DevOps:** cloud infrastructure, CI/CD, containerization, and deployment automation.
+- **Product Design & Digital Transformation:** user research, interface design, and the integration of AI into existing workflows and operations.
 
-Our main areas of work include:
+## Featured projects
 
-* AI & Machine Learning: NLP, Computer Vision, Speech Processing, Graph Learning, and Generative AI
-* Software Engineering: web, mobile, and desktop applications, APIs, and system architecture
-* Cloud & DevOps: cloud migration, CI/CD, and containerization
-* UI/UX Design: user research, interface design, and product experience
-* Digital Transformation: digitalization solutions and the integration of AI into existing operations
+A selection of our public research projects, AI applications, and tools for researchers and developers. These projects are at different stages of development; see each repository for its current capabilities, setup instructions, and contribution guidelines.
+
+### Research & Knowledge Management
+
+| Project | Description |
+| :--- | :--- |
+| [**Axorbis**](https://github.com/AIAI-Laboratory/axorbis) | An AI-assisted research workspace for investigating questions, managing sources, checking claims, and conducting experiments with an emphasis on evidence. |
+| [**Shoko**](https://github.com/AIAI-Laboratory/shoko) | A local-first macOS research workspace connecting research questions, Zotero literature, datasets, experiments, results, and paper drafts. |
+
+### AI Agents & Developer Tools
+
+| Project | Description |
+| :--- | :--- |
+| [**Laya MCP Server**](https://github.com/AIAI-Laboratory/laya-mcp-server) | A self-hosted decision-support service for AI agents, accessible through MCP, REST APIs, and a web playground. |
+| [**AIAI Skills**](https://github.com/AIAI-Laboratory/aiai-skills) | A collection of reusable agent skills for research and software engineering workflows. |
+| [**Skill Vault**](https://github.com/AIAI-Laboratory/skill-vault) | A local-first Chrome extension for organizing and reusing prompts and skills across AI chat platforms. |
+
+### Applied AI & Language Technology
+
+| Project | Description |
+| :--- | :--- |
+| [**Secretary Kim**](https://github.com/AIAI-Laboratory/secretary-Kim) | A Discord assistant that uses Gemini to schedule events and tasks from natural language, alongside music playback features. |
+| [**WiseAI**](https://github.com/AIAI-Laboratory/wiseAI) | A Python library, local API, and interface for AI-assisted question answering, web search, research, image generation, and source processing. |
+| [**Vietnamese Dialect Classification**](https://github.com/AIAI-Laboratory/vietnamese-dialect-classification) | A research project focused on classifying Vietnamese dialects. |
+| [**AI Vietnamese Dubbing**](https://github.com/AIAI-Laboratory/ai-vietnamese-dubbing) | A browser extension for automatically dubbing videos into Vietnamese. |
+
+[Explore all repositories →](https://github.com/orgs/AIAI-Laboratory/repositories)
 
 ## What we value
 
-Technology changes quickly, so continuous learning is part of how we work. We experiment, revisit old assumptions, and rebuild things when a better approach becomes available.
-
-We also believe in sharing what we learn. Open source gives us a practical way to contribute code, models, tools, and knowledge back to the wider community.
-
-Our projects should solve an actual problem. Technical complexity alone is not a goal; what matters is whether the result is useful to the people who use it.
-
-Collaboration comes with responsibility. We encourage different viewpoints and open discussion while holding ourselves accountable for the quality, reliability, and safety of what we build.
+- **Continuous learning.** We stay curious, question our assumptions, and improve our work as new evidence and better approaches emerge.
+- **Practical impact.** We start with real problems and judge our work by its usefulness, not its technical complexity alone.
+- **Open collaboration.** We share code, tools, and knowledge where possible, and welcome different perspectives and constructive feedback.
+- **Responsible engineering.** We value reproducibility, maintainability, reliability, and safety throughout research and development.
 
 ## Team
 
@@ -37,21 +64,21 @@ Collaboration comes with responsibility. We encourage different viewpoints and o
     <tr>
       <td align="center" width="140">
         <a href="https://github.com/huuannnn">
-          <img src="https://github.com/huuannnn.png" width="80" height="80" alt="Hữu An" style="border-radius: 50%;" /><br />
+          <img src="https://github.com/huuannnn.png?size=160" width="80" height="80" alt="Hữu An" /><br />
           <b>Hữu An</b>
         </a><br />
         <sub>AI Researcher</sub>
       </td>
       <td align="center" width="140">
         <a href="https://github.com/mainhatduy">
-          <img src="https://github.com/mainhatduy.png" width="80" height="80" alt="Nhật Duy" style="border-radius: 50%;" /><br />
+          <img src="https://github.com/mainhatduy.png?size=160" width="80" height="80" alt="Nhật Duy" /><br />
           <b>Nhật Duy</b>
         </a><br />
         <sub>AI Engineer</sub>
       </td>
       <td align="center" width="140">
         <a href="https://github.com/ntkhoi2810">
-          <img src="https://github.com/ntkhoi2810.png" width="80" height="80" alt="Thái Khôi" style="border-radius: 50%;" /><br />
+          <img src="https://github.com/ntkhoi2810.png?size=160" width="80" height="80" alt="Thái Khôi" /><br />
           <b>Thái Khôi</b>
         </a><br />
         <sub>AI Researcher</sub>
@@ -60,21 +87,21 @@ Collaboration comes with responsibility. We encourage different viewpoints and o
     <tr>
       <td align="center" width="140">
         <a href="https://github.com/htrnguyen">
-          <img src="https://github.com/htrnguyen.png" width="80" height="80" alt="Trọng Nguyễn" style="border-radius: 50%;" /><br />
+          <img src="https://github.com/htrnguyen.png?size=160" width="80" height="80" alt="Trọng Nguyễn" /><br />
           <b>Trọng Nguyễn</b>
         </a><br />
         <sub>AI Engineer</sub>
       </td>
       <td align="center" width="140">
         <a href="https://github.com/truni46">
-          <img src="https://github.com/truni46.png" width="80" height="80" alt="Chí Trung" style="border-radius: 50%;" /><br />
+          <img src="https://github.com/truni46.png?size=160" width="80" height="80" alt="Chí Trung" /><br />
           <b>Chí Trung</b>
         </a><br />
         <sub>AI Engineer</sub>
       </td>
       <td align="center" width="140">
         <a href="https://github.com/DoThanh1611">
-          <img src="https://github.com/DoThanh1611.png" width="80" height="80" alt="Kiều Thanh" style="border-radius: 50%;" /><br />
+          <img src="https://github.com/DoThanh1611.png?size=160" width="80" height="80" alt="Kiều Thanh" /><br />
           <b>Kiều Thanh</b>
         </a><br />
         <sub>Business Analyst</sub>
@@ -83,21 +110,21 @@ Collaboration comes with responsibility. We encourage different viewpoints and o
     <tr>
       <td align="center" width="140">
         <a href="https://github.com/datvn21">
-          <img src="https://github.com/datvn21.png" width="80" height="80" alt="Tiến Đạt" style="border-radius: 50%;" /><br />
+          <img src="https://github.com/datvn21.png?size=160" width="80" height="80" alt="Tiến Đạt" /><br />
           <b>Tiến Đạt</b>
         </a><br />
         <sub>DevOps Engineer</sub>
       </td>
       <td align="center" width="140">
         <a href="https://github.com/ndk-303">
-          <img src="https://github.com/ndk-303.png" width="80" height="80" alt="Đăng Khoa" style="border-radius: 50%;" /><br />
+          <img src="https://github.com/ndk-303.png?size=160" width="80" height="80" alt="Đăng Khoa" /><br />
           <b>Đăng Khoa</b>
         </a><br />
         <sub>Software Engineer</sub>
       </td>
       <td align="center" width="140">
         <a href="https://github.com/vietngia249">
-          <img src="https://github.com/vietngia249.png" width="80" height="80" alt="Việt Nghĩa" style="border-radius: 50%;" /><br />
+          <img src="https://github.com/vietngia249.png?size=160" width="80" height="80" alt="Việt Nghĩa" /><br />
           <b>Việt Nghĩa</b>
         </a><br />
         <sub>Software Engineer</sub>
@@ -106,32 +133,24 @@ Collaboration comes with responsibility. We encourage different viewpoints and o
   </table>
 </div>
 
-## Featured projects
-
-We reserve part of our resources for projects that are open to the community, including tools, platforms, and other resources that people can use, study, or contribute to.
-
-*Projects are being updated.*
-
-<!-- Add project names and short descriptions below -->
-
-<!--
-- **[Project Name 1]**: Short description.
-- **[Project Name 2]**: Short description.
-- **[Project Name 3]**: Short description.
--->
-
 ## Contributions
-![AIAI-Laboratory organization GitHub stats](https://aisq.dev/api/github-org-stats/AIAI-Laboratory?repos=8&limit=6&color=ff3b30)
+
+![AIAI Laboratory GitHub organization statistics](https://aisq.dev/api/github-org-stats/AIAI-Laboratory?repos=8&limit=6&color=ff3b30)
 
 ## Get involved
 
-If you are interested in AI, software, or technology, there are several ways to take part. You can propose an idea, report an issue, improve documentation, contribute code, or work with us on an open source project.
+Whether you are a researcher, developer, designer, or someone interested in technology, there are many ways to work with us:
 
-Contributions do not have to be large to be useful.
+- Explore our projects and try the available tools.
+- Report bugs, suggest features, or improve documentation.
+- Contribute code, tests, research ideas, or experiments.
+- Reach out to discuss research and engineering collaborations.
+
+Before contributing, check the repository's documentation, contribution guidelines, and license. Small, thoughtful contributions are always valuable.
 
 ## Contact
 
-* 📧 **Email:** [info@aisq.science](mailto:info@aisq.science)
-* 🤗 **Hugging Face:** [aiai-laboratory](https://huggingface.co/aiai-laboratory)
-* 🌐 **Website:** [aisq.science](https://aisq.science/)
-* **LinkedIn:** [aiai-laboratory](https://www.linkedin.com/company/aiai-laboratory/)
+- **Email:** [info@aisq.science](mailto:info@aisq.science)
+- **Website:** [aisq.science](https://aisq.science/)
+- **Hugging Face:** [aiai-laboratory](https://huggingface.co/aiai-laboratory)
+- **LinkedIn:** [AIAI Laboratory](https://www.linkedin.com/company/aiai-laboratory/)
